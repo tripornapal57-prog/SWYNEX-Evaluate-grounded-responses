@@ -46,4 +46,4 @@ The script writes `output/evaluation-results.csv`, `output/evaluation-summary.cs
 - All source examples are fictional practice data. Do not add real personal, customer, or confidential information.
 
 ## Reproducibility
-Run `python assistant.py` from this folder after installing pandas. Keep the generated CSV outputs and add a screenshot of the terminal and evaluation table to `screenshot/` before submission.
+Run `python assistant.py` from this folder after installing pandas. Keep the generated CSV outputs and add screenshots of the terminal and evaluation table to `Screenshot/` before submission.
