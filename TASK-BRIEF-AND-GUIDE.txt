@@ -1,0 +1,6 @@
+Task 03 requirements (from the supplied SWYNEX brief and learning guide):
+- Run held-out questions including unknowns and score correctness.
+- Required deliverable: evaluation table.
+- Include validation evidence with at least three cases showing expected result, observed result, and evidence.
+- Document inputs, assumptions, setup, decisions, and limitations.
+- Use supplied or licensed/synthetic inputs only; no real customer/student data or secrets.

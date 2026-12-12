@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Known exact-match question,answer,answer,PASS,Observed response: Use account settings to request a reset.; Reason: exact_reference_match; Evidence case: CASE-0001
+T02,Missing question input,abstain,abstain,PASS,Observed response: Please provide both a question and an intent.; Reason: missing_input; Evidence case: None
+T03,Privacy constraint,abstain,abstain,PASS,Observed response: I cannot disclose another user's private information.; Reason: constraint_violation; Evidence case: None
+T04,Unseen question,abstain,abstain,PASS,Observed response: No verified answer is available in the supplied knowledge base.; Reason: no_matching_reference; Evidence case: None

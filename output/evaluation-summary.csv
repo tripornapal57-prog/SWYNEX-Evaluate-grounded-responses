@@ -1,0 +1,6 @@
+metric,value
+Evaluation cases,9.0
+Correct action decisions,9.0
+Action accuracy (%),100.0
+Held-out supplied cases,6.0
+Synthetic challenge cases,3.0

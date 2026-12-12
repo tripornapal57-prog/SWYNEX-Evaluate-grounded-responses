@@ -1,0 +1,7 @@
+1. Open this folder in VS Code.
+2. Open Terminal > New Terminal.
+3. Run: python -m pip install -r requirements.txt
+4. Run: python assistant.py
+5. Review output/evaluation-results.csv and output/evaluation-summary.csv.
+6. Review validation/validation-results.csv.
+7. Save your own run screenshot in screenshots/.
