@@ -38,6 +38,15 @@ The script writes `output/evaluation-results.csv`, `output/evaluation-summary.cs
 - `answer_exact_match` is a strict text comparison and is reported separately from action correctness.
 - The baseline uses exact normalized question + intent matching. It is deliberately simple and deterministic.
 
+## Evaluation results
+
+- Held-out cases: 6
+- Synthetic challenge cases: 3
+- Total evaluation cases: 9
+- Correct action decisions: 9/9 (100%)
+- Validation tests passed: 4/4
+- Exact response text matching is measured separately from action correctness.
+
 ## Limitations
 - This is not a trained language model, embedding search system, or production assistant.
 - The supplied 24 records repeat a small set of patterns. Therefore the held-out score is a small demonstration, not a statistically reliable performance estimate.
